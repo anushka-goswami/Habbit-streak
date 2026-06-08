@@ -1,0 +1,20 @@
+{
+  "name": "habit-streak-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack habit tracker with auth, OTP verification, MongoDB storage, reminders, notes, and an interactive dashboard.",
+  "scripts": {
+    "dev": "concurrently \"corepack pnpm --filter habit-streak-maker-backend dev\" \"corepack pnpm --filter habit-streak-maker-frontend dev\"",
+    "server": "corepack pnpm --filter habit-streak-maker-backend dev",
+    "client": "corepack pnpm --filter habit-streak-maker-frontend dev",
+    "build": "corepack pnpm --filter habit-streak-maker-frontend build",
+    "lint": "corepack pnpm --filter habit-streak-maker-frontend lint"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
